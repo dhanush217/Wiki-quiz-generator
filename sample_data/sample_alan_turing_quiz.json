@@ -1,0 +1,123 @@
+{
+  "id": 1,
+  "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+  "title": "Alan Turing",
+  "summary": "Alan Mathison Turing OBE FRS was a British mathematician, computer scientist, logician, cryptanalyst, philosopher, and theoretical biologist. Turing was highly influential in the development of theoretical computer science, providing a formalisation of the concepts of algorithm and computation with the Turing machine, which can be considered a model of a general-purpose computer.",
+  "key_entities": {
+    "people": ["Alan Turing", "Alonzo Church", "John von Neumann"],
+    "organizations": ["University of Cambridge", "Bletchley Park", "National Physical Laboratory"],
+    "locations": ["United Kingdom", "London", "Maida Vale"]
+  },
+  "sections": ["Early life", "Education", "Career", "World War II work", "Later life", "Recognition and legacy"],
+  "quiz": [
+    {
+      "question": "Where did Alan Turing study?",
+      "options": [
+        "Harvard University",
+        "Cambridge University", 
+        "Oxford University",
+        "Princeton University"
+      ],
+      "answer": "Cambridge University",
+      "difficulty": "easy",
+      "explanation": "Turing studied at King's College, Cambridge, where he earned a first-class honours degree in mathematics."
+    },
+    {
+      "question": "What was Alan Turing's main contribution during World War II?",
+      "options": [
+        "Atomic research",
+        "Breaking the Enigma code",
+        "Inventing radar",
+        "Developing jet engines"
+      ],
+      "answer": "Breaking the Enigma code",
+      "difficulty": "medium",
+      "explanation": "Turing worked at Bletchley Park, Britain's codebreaking centre, where he played a crucial role in cracking the German Enigma cipher."
+    },
+    {
+      "question": "What is the 'Turing test' designed to measure?",
+      "options": [
+        "Mathematical ability",
+        "Machine intelligence",
+        "Cryptographic skills",
+        "Programming proficiency"
+      ],
+      "answer": "Machine intelligence",
+      "difficulty": "hard",
+      "explanation": "The Turing test evaluates a machine's ability to exhibit intelligent behavior equivalent to, or indistinguishable from, that of a human."
+    },
+    {
+      "question": "In which year did Alan Turing pass away?",
+      "options": [
+        "1952",
+        "1954",
+        "1956",
+        "1958"
+      ],
+      "answer": "1954",
+      "difficulty": "easy",
+      "explanation": "Turing died on 7 June 1954, at the age of 41."
+    },
+    {
+      "question": "What programming concept is Turing credited with founding?",
+      "options": [
+        "Object-oriented programming",
+        "Functional programming", 
+        "Formal verification",
+        "Computational theory"
+      ],
+      "answer": "Computational theory",
+      "difficulty": "hard",
+      "explanation": "Turing laid the theoretical foundations for computer science with his work on computability and the Turing machine."
+    },
+    {
+      "question": "What was the name of Turing's first major cryptographic machine?",
+      "options": [
+        "Colossus",
+        "Bombe",
+        "Enigma",
+        "Lorenz"
+      ],
+      "answer": "Bombe",
+      "difficulty": "medium",
+      "explanation": "The Bombe was an electromechanical device used by British cryptanalysts to help break Enigma-encrypted messages."
+    },
+    {
+      "question": "Which honour did Alan Turing receive posthumously in 2013?",
+      "options": [
+        "Knight Bachelor",
+        "Order of the British Empire",
+        "Royal Pardon",
+        "Peerage"
+      ],
+      "answer": "Royal Pardon",
+      "difficulty": "medium",
+      "explanation": "Queen Elizabeth II granted Turing a posthumous royal pardon in December 2013 for his 1952 conviction for homosexuality."
+    },
+    {
+      "question": "What was Turing's preferred method for discovering new mathematical proofs?",
+      "options": [
+        "Pure logical deduction",
+        "Visual intuition and doodling",
+        "Symbolic manipulation",
+        "Computational verification"
+      ],
+      "answer": "Visual intuition and doodling",
+      "difficulty": "hard",
+      "explanation": "Turing was known to work out mathematical problems by drawing and doodling, often on scrap paper."
+    }
+  ],
+  "related_topics": [
+    "Cryptography",
+    "Enigma machine", 
+    "Computer science history",
+    "Artificial intelligence",
+    "Bletchley Park",
+    "Computational theory",
+    "Turing test"
+  ],
+  "created_at": "2025-11-05T10:00:00.000Z",
+  "updated_at": "2025-11-05T10:05:00.000Z",
+  "is_processing": false,
+  "error_message": null
+}
